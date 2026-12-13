@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e0d0b">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' file:; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>墙中之鼠 · The Rats in the Walls | RimWorld 事件模组</title>
+<meta name="description" content="老鼠比殖民地来得早。墙里的世界比老鼠老。走进十三间房，寻找移动的粉笔记号，与三头九宫者相遇。">
+<link rel="canonical" href="https://aaaachun.github.io/wallrat/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="墙中之鼠 · RimWorld 事件模组">
+<meta property="og:description" content="墙上多了一个洞。你要封住它，还是进去看看？">
+<meta property="og:url" content="https://aaaachun.github.io/wallrat/">
+<meta property="og:image" content="https://aaaachun.github.io/wallrat/art/share.jpg">
+<meta property="og:image:alt" content="墙上的洞裂开了，一只老鼠正望向走廊尽头的红门。">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="art/mark.png">
+<link rel="apple-touch-icon" href="art/mark.png">
+<link rel="preload" as="image" media="(max-width:700px)" href="art/portrait.webp">
+<link rel="preload" as="image" media="(min-width:701px)" href="art/entrance.webp">
+<link rel="stylesheet" href="style.css?v=fce4cc0aa9">
+<script defer src="catalog.js?v=2a91b6e6a7"></script>
+<script defer src="site.js?v=e8245d36c0"></script>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="i-arr" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+ <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="i-share" viewBox="0 0 24 24"><circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m7.7 10.55 7.6-4.1m-7.6 7.1 7.6 4.1"/></symbol>
+ <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 6 3.5 2 4v15c4-.5 7 0 10 2 3-2 6-2.5 10-2V4c-4-.5-7 0-10 2Zm0 0v15"/></symbol>
+ <symbol id="i-door" viewBox="0 0 24 24"><path d="M3 21h18M6 21V4h12v17M6 4l8-2v19M11 12v1"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+ <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M3 16v5h18v-5"/></symbol>
+ <symbol id="i-light" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2 2m11.6 11.6 2 2M4.2 19.8l2-2M17.8 6.2l2-2"/></symbol>
+ <symbol id="i-mark" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol>
+ <symbol id="i-find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+</svg>
+<a href="#walls" class="skip">跳到墙内探索</a>
+<header id="mast">
+ <div class="top">
+  <a class="brand" href="#entrance"><img width="44" height="44" src="art/mark.png" alt=""><b>墙中之鼠</b></a>
+  <nav id="nav" aria-label="展览目录"><a href="#walls">墙内探索</a><a href="#rats">鼠群图鉴</a><a href="#mother">母体研究</a><a href="#flesh">血肉武器</a><a href="#objects">物品与建筑</a><a href="#archive">设定档案</a></nav>
+  <div class="actions">
+   <button id="sound" class="sound" aria-label="环境音" aria-pressed="false" title="开启环境音"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></button>
+   <button class="shareBtn" data-do="share"><svg><use href="#i-share"/></svg>分享</button>
+   <button id="menu" aria-label="目录" aria-controls="nav" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+  </div>
+ </div>
+</header>
+<main>
+<section id="entrance" class="hero" data-scene="0">
+ <div class="backdrop" id="backdrop">
+  <picture><source media="(max-width:700px)" srcset="art/portrait.webp"><img id="cover" src="art/entrance.webp" fetchpriority="high" alt="一只老鼠望着墙内走廊尽头的红门"></picture>
+ </div>
+ <canvas id="dust" aria-hidden="true"></canvas>
+ <div class="heroFrame wrap">
+  <div class="heroCopy">
+   <div class="eyebrow"><i></i><span>RIMWORLD</span><b></b>事件模组<span class="dev">开发中</span></div>
+   <h1><img src="art/title.webp" fetchpriority="high" width="1200" height="344" alt="墙中之鼠"></h1>
+   <div class="subname" lang="en">The Rats in the Walls</div>
+   <p id="lead" aria-live="polite">老鼠比殖民地来得早。<br>墙里的世界比老鼠老。</p>
+   <div class="choices">
+    <a href="#walls" id="enter" class="cta prime"><span>进入墙内</span><svg><use href="#i-arr"/></svg></a>
+    <a href="#archive" class="cta ghost"><svg><use href="#i-book"/></svg>翻阅档案</a>
+   </div>
+  </div>
+ </div>
+ <div class="heroBase wrap">
+  <a class="deeper" href="#walls"><span></span>向下探索</a>
+  <div class="reel">
+   <button class="circle" data-do="scene" data-v="-1" aria-label="上一幅插图"><svg class="prev"><use href="#i-next"/></svg></button>
+   <div class="slides" id="slides"></div>
+   <button class="circle" data-do="scene" data-v="1" aria-label="下一幅插图"><svg><use href="#i-next"/></svg></button>
+   <button class="quiet" data-do="zoomHero" aria-label="放大插图" title="放大插图"><svg><use href="#i-expand"/></svg></button>
+  </div>
+ </div>
+</section>
+<noscript>请在浏览器内启用 JavaScript 以探索房间和图鉴。<a href="art/poster.jpg">查看分享海报</a></noscript>
+<section class="chapter" id="walls">
+ <div class="wrap">
+  <div class="heading"><div><div class="folio">01 <i></i> BEHIND THE WALLS</div><h2>墙内探索</h2></div>
+   <p>“我回头，门不在了。我数过步数，来时十七步。<br>我站在第十七步的位置，墙是平的。”</p></div>
+  <div class="room-layout frame">
+   <div class="room-list" id="roomList" aria-label="房间目录"></div>
+   <div class="room-stage" id="roomStage">
+    <div class="blueprint"></div>
+    <div class="room-box" id="roomBox"><img id="roomArt" alt="墙内场景" loading="lazy"><button id="spot" data-do="trace" aria-label="调查房间里的线索"><i></i></button></div>
+    <div class="tools"><button class="chip" id="light" data-do="light" aria-pressed="false"><svg><use href="#i-light"/></svg><span>开灯</span></button>
+     <button data-do="zoomRoom" class="quiet" aria-label="放大房间"><svg><use href="#i-expand"/></svg></button>
+    </div>
+   </div>
+   <article class="room-info">
+    <div class="room-title"><div class="number" id="roomNum"></div><h3 id="roomName"></h3><div id="roomSize"></div></div>
+    <p id="roomIntro"></p><div id="finding" aria-live="polite"></div>
+    <div class="room-foot"><span id="found"></span><div><button class="circle" data-do="step" data-v="-1" aria-label="上一间"><svg class="prev"><use href="#i-arr"/></svg></button>
+    <button class="circle" data-do="step" data-v="1" aria-label="下一间"><svg><use href="#i-arr"/></svg></button></div></div>
+   </article>
+  </div>
+ </div>
+</section>
+<section class="chapter" id="rats">
+ <div class="wrap">
+  <div class="heading"><div><div class="folio">02 <i></i> THE COLONY</div><h2>鼠群图鉴</h2></div><p>它们都是母体的幼崽。<br>喂什么，就长成什么。</p></div>
+  <div class="tabs specimens" id="species"></div>
+  <div class="specimen frame" id="specimen"></div>
+ </div>
+</section>
+<section class="chapter" id="mother">
+ <div class="wrap">
+  <div class="heading"><div><div class="folio">03 <i></i> THE MATRIARCH</div><h2>母体研究</h2></div><p>“它先开口说话。<br>我没想到它会说话。”</p></div>
+  <div class="research frame">
+   <div class="lab-illustration"><img loading="lazy" src="art/mother.webp" alt="墙洞里的三头九宫者"><button class="circle" data-do="zoomMother" aria-label="放大母体设定图"><svg><use href="#i-expand"/></svg></button></div>
+   <div class="lab"><div class="tabs" id="studyMode"></div><div id="experiment"></div></div>
+  </div>
+ </div>
+</section>
+<section class="chapter collection" id="flesh">
+ <div class="wrap">
+  <div class="heading"><div><div class="folio">04 <i></i> FLESH &amp; BONE</div><h2>血肉武器</h2></div><p>“它开始挑食了。以前什么都吃。”<br>开发中设计稿，可切换同一设计的不同版本。</p></div>
+  <div id="flesh-list"></div>
+ </div>
+</section>
+<section class="chapter collection" id="objects">
+ <div class="wrap">
+  <div class="heading"><div><div class="folio">05 <i></i> OBJECTS &amp; STRUCTURES</div><h2>物品与建筑</h2></div><p>墙上的小洞长成了门。<br>从粮仓到卧室，房子正一点点变成它们的。</p></div>
+  <div id="objects-list"></div>
+ </div>
+</section>
+<section class="chapter" id="archive">
+ <div class="wrap">
+  <div class="heading"><div><div class="folio">06 <i></i> FIELD NOTES</div><h2>设定档案</h2></div><p>他们把第一封信寄出去时，<br>还以为只是粮食少了几袋。</p></div>
+  <div class="record frame">
+   <div class="letter"><img src="art/letter.webp" alt="破损的墙面后探出两只老鼠" loading="lazy"><button class="circle" data-do="zoomLetter" aria-label="放大事件插图"><svg><use href="#i-expand"/></svg></button></div>
+   <div class="lore" id="lore"></div>
+  </div>
+  <div class="ending"><span>“我不闭眼。闭上以后，会有东西替我做梦。”</span><button class="cta ghost" data-do="share"><svg><use href="#i-share"/></svg>分享这面墙</button></div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <a class="brand" href="#entrance"><img width="40" height="40" loading="lazy" src="art/mark.png" alt=""><b>墙中之鼠</b></a>
+  <p>RimWorld 非官方事件模组 · 开发中<br>本站展示美术与故事设定，实际内容以发布版本为准。含身体恐怖题材。</p>
+  <a class="back" href="#entrance">返回顶部 <svg><use href="#i-arr"/></svg></a>
+ </div>
+</footer>
+<dialog id="viewer" aria-labelledby="dialogTitle"></dialog>
+<div id="notice" role="status" hidden></div>
+</body>
+</html>
